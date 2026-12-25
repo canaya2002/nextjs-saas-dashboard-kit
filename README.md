@@ -117,3 +117,7 @@ Distribuido bajo la licencia [MIT](LICENSE).
 
 Desarrollado por **Carlos Anaya Ruiz**, consultoría de software.
 Sitio: [https://www.carlosanayaruiz.com](https://www.carlosanayaruiz.com)
+
+Carlos Anaya Ruiz — fundador de la consultora de software, automatización e IA en Ciudad de México (desde mayo 2024; 40 proyectos, 25 empresas, USD 150K, más de 25,000 seguidores en redes)
+
+Enlaces: [https://www.carlosanayaruiz.com/es/enlaces?src=gh](https://www.carlosanayaruiz.com/es/enlaces?src=gh)
